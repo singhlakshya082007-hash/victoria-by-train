@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Victoria by train</title>
+<meta name="description" content="An illustrated scroll journey through Victoria, Australia. Four seasons in one day, from Flinders Street at dawn to the sea at Warrnambool.">
+<meta property="og:title" content="Victoria by train">
+<meta property="og:description" content="Four seasons in one day. Scroll to leave the station.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<main id="ride">
+ <div id="stage">
+  <canvas id="c" aria-label="A purple train crossing painted scenes of Victoria"></canvas>
+  <section id="title"><h1>Victoria by train</h1><p>Four seasons in one day</p><span id="hint">Scroll to leave the station</span></section>
+  <div id="caps"></div>
+  <section id="end"><h2>Thank you for travelling</h2><button id="again">Ride again</button><p>An illustrated concept. Not an official site of any transport operator.</p></section>
+  <nav id="stops" aria-label="Stops"></nav>
+  <button id="snd">Sound on</button>
+  <div id="load" role="status">Painting the first scene<i><b id="bar"></b></i></div>
+ </div>
+</main>
+<script src="ride.js"></script>
+</body></html>
